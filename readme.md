@@ -25,7 +25,9 @@ This project implements a complete local motion planning stack for an ego vehicl
 
 ## How to Run
 
-Start the CARLA simulator, then run the Python client from the project folder:
+# To launch CARLA in windowed mode with the Course4 map, run the following command from the CARLA simulator folder:
+
+CarlaUE4.exe /Game/Maps/Course4 -windowed -carla-server -benchmark -fps=30
 
 ```bash
 python module_7.py
