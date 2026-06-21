@@ -1,0 +1,12 @@
+﻿.venv36/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+controller_output/
+run_log.txt
+get-pip.py
+module_7_old.py
+module_7_v1.py
+.vscode/
